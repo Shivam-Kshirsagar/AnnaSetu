@@ -1,6 +1,6 @@
 # AnnaSetu — Advanced Food Rescue Platform 🍱
 
-A MERN + TypeScript food-rescue platform connecting donors, NGOs and volunteers.
+A MERN + TypeScript food-rescue platform connecting donors, NGOs and volunteers  .
 
 ## Run
 
